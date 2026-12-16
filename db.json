@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Chuột Logitech",
+      "price": 350000,
+      "quantity": 0
+    },
+    {
+      "id": "3",
+      "name": "Bàn phím cơ",
+      "price": 850000,
+      "quantity": 15
+    },
+    {
+      "id": "4",
+      "name": "Màn hình Asus",
+      "price": 9500000,
+      "quantity": 10
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
